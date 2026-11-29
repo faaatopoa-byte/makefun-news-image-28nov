@@ -83,8 +83,10 @@ Honest per-step log of the agent session that built this entry. Times WIB,
 - whoami → faaatopoa-byte (id 360056078); created public repo
   faaatopoa-byte/makefun-news-image-28nov
   (https://github.com/faaatopoa-byte/makefun-news-image-28nov).
-- bootstrap commit ("Initial commit", .makefun/owner.json); entry commit
-  (8 files, tree verified below).
+- bootstrap commit 722db8b6304a22b082f06d086527b9794c3860a5 ("Initial
+  commit", .makefun/owner.json); entry commit
+  7d285e5a652d303fd2310718f1eb28efd7a0b09c, tree
+  b8011cdbcc81aa8c0e29496b92027cbca83ae1fb, 8 files.
 - Remote tree verified against the local tree: all 8 blob SHAs match
   (computed locally with Python sha1, no git binary used).
 - About set: homepage https://make.fun/bounty/news-image-20261128,
